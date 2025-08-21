@@ -3,6 +3,24 @@ layout: default
 title: Guilty Dog Games.
 ---
 <div class="blurb">
-	<h1>Games by Guilty Dog Productions.</h1>
+	<h1>Games by Guilty Dog VR.</h1>
 	<p>I'm Claire, an Indie / ex AAA game developer with a passion for <em>Virtual Reality</em>. I couldn't get a job doing what I wanted to do without moving across the country or even the world, so I walked away to try to do things my own way. <a href="/about">Read more about me...</a></p>
 </div><!-- /.blurb -->
+
+<h2>Live Clock (from WebAssembly)</h2>
+<pre id="clock-output" style="font-size: 1.5em;"></pre>
+
+<script>
+  var Module = {
+    onRuntimeInitialized: function () {
+      const getTimeString = Module.cwrap("get_time_string", "string", []);
+      setInterval(() => {
+        const timeStr = getTimeString();
+        document.getElementById("clock-output").textContent = timeStr;
+      }, 1000);
+    }
+  };
+</script>
+<script src="/code/clock.js"></script>
+
+

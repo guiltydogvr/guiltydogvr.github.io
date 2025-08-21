@@ -7,7 +7,7 @@ Claire Rogers - CV
 
 ## Profile 
 
-Experienced Video Game Programmer with 28+ years in the games industry, specializing in 3D graphics and Virtual Reality. Skilled in adapting to diverse areas of development, with a strong passion for VR as the future of interactive entertainment. Known for a dedicated work ethic, collaborative approach, and the ability to deliver high-quality results both independently and as part of a team.
+Experienced Video Game Programmer with 29+ years in the games industry, specializing in 3D graphics and Virtual Reality. Skilled in adapting to diverse areas of development, with a strong passion for VR as the future of interactive entertainment. Known for a dedicated work ethic, collaborative approach, and the ability to deliver high-quality results both independently and as part of a team.
 
 Experience
 ----------
